@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react'
+import Login from './components/Login';
 
 function App() {
   const [serverStatus, setServerStatus] = useState('Checking backend...')
